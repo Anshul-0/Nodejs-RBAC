@@ -1,4 +1,4 @@
-const mongoose = require("mongodb");
+const mongoose = require("mongoose");
 const { required } = require("zod/mini");
 
 const userSchema = new mongoose.Schema({
